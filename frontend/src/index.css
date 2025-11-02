@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+  background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url("../Backimg.jpeg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Define the shake animation */
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-10px); }
+  50% { transform: translateX(10px); }
+  75% { transform: translateX(-10px); }
+  100% { transform: translateX(0); }
+}
+
+/* Apply the animation to the desired element */
+.shake {
+  display: inline-block;  /* Ensure the element has inline block property */
+  animation: shake 0.5s ease-in-out;
+  animation-iteration-count: infinite; /* Optional: Remove if you don't want it to repeat infinitely */
+}
